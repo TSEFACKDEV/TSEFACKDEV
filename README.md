@@ -50,11 +50,11 @@ Waste collection management and route optimisation for Douala — UML analysis f
 
 <sub>React · Node · Express · MongoDB · TypeScript · UML</sub>
 
-Also: [Taskflow](https://github.com/TSEFACKDEV/Taskflow), [Rigo &amp; Enzo](https://github.com/TSEFACKDEV/vehicule), [IDS Sprachschule](https://github.com/TSEFACKDEV/ids-sprachschule), [DATAPIPE](https://github.com/TSEFACKDEV/DATAPIPE) (ETL in Rust), [devops-cli-tool](https://github.com/TSEFACKDEV/devops-cli-tool).
+**Other work** — [Taskflow](https://github.com/TSEFACKDEV/Taskflow), [Rigo &amp; Enzo](https://github.com/TSEFACKDEV/vehicule), [IDS Sprachschule](https://github.com/TSEFACKDEV/ids-sprachschule), [DATAPIPE](https://github.com/TSEFACKDEV/DATAPIPE) (ETL in Rust), [devops-cli-tool](https://github.com/TSEFACKDEV/devops-cli-tool).
 
-<p>
-  <a href="https://github.com/TSEFACKDEV/safinum-nkaplingua"><img src="https://tsefack.online/work/nkaplingua.jpg" alt="NkapLingua — financial interfaces translated into Fulfulde, Ewondo and Duala" width="49%" /></a>
-  <a href="https://github.com/TSEFACKDEV/gestactes"><img src="https://tsefack.online/work/gestactes.jpg" alt="GestActes — administrative acts, traceable from request to signature" width="49%" /></a>
+<p align="center">
+  <a href="https://github.com/TSEFACKDEV/safinum-nkaplingua"><img src="https://tsefack.online/work/nkaplingua.jpg" alt="NkapLingua — financial interfaces translated into Fulfulde, Ewondo and Duala" height="250" /></a>
+  <a href="https://github.com/TSEFACKDEV/gestactes"><img src="https://tsefack.online/work/gestactes.jpg" alt="GestActes — administrative acts, traceable from request to signature" height="250" /></a>
 </p>
 
 <sub>NkapLingua, left — a translation layer that never touches the host page. GestActes, right — administrative acts, traceable from request to signature.</sub>
