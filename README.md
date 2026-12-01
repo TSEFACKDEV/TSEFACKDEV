@@ -14,40 +14,52 @@ Final-year software engineering student at ENSPD. Currently building **Faucon**,
 
 ## Selected work
 
-**[BuyAndSale](https://buyandsale.cm)**
+#### [BuyAndSale](https://buyandsale.cm)
+
 A marketplace for buying and selling across Cameroon, live with a web client and an Android app. I built the API, the data model, the media pipeline and the mobile experience.
+
 <sub>2025 · React · React Native · TypeScript · Node · Express · Prisma · PostgreSQL · [buyandsale.cm](https://buyandsale.cm) · [case study](https://tsefack.online/work/buyandsale)</sub>
 
-**[Faucon](https://github.com/TSEFACKDEV/faucon-client)**
+#### [Faucon](https://github.com/TSEFACKDEV/faucon-client)
+
 Fleet telemetry from tracker to control tower. Firmware, MQTT ingestion, a typed API, live position, trip replay, geofences and alerts.
+
 <sub>2026 · Next.js · React Native · Express · Prisma · PostgreSQL · MQTT · Socket.IO · ESP32-C3 · [web](https://github.com/TSEFACKDEV/faucon-client) · [mobile](https://github.com/TSEFACKDEV/faucon-mobile) · [API](https://github.com/TSEFACKDEV/faucon-api)</sub>
 
-**[LocatCam](https://github.com/TSEFACKDEV/LocatCam_server)**
+#### [LocatCam](https://github.com/TSEFACKDEV/LocatCam_server)
+
 Student housing, end to end. A .NET 10 API with JWT refresh tokens, geospatial search, messaging and moderation, and a .NET MAUI app that keeps working offline.
+
 <sub>2026 · C# · ASP.NET Core · EF Core · PostgreSQL · Docker · .NET MAUI · [API](https://github.com/TSEFACKDEV/LocatCam_server) · [mobile](https://github.com/TSEFACKDEV/LocatCam_mobile)</sub>
 
-**[NkapLingua](https://github.com/TSEFACKDEV/safinum-nkaplingua)**
+#### [NkapLingua](https://github.com/TSEFACKDEV/safinum-nkaplingua)
+
 A browser extension that translates financial interfaces into Fulfulde, Ewondo and Duala without modifying the host site and without reading sensitive fields.
+
 <sub>JavaScript · Chrome MV3 · Python · FastAPI · NLLB · GitHub Actions</sub>
 
-**[GestActes](https://github.com/TSEFACKDEV/gestactes)**
+#### [GestActes](https://github.com/TSEFACKDEV/gestactes)
+
 Requests, instructions, signature, archive. A civic workflow where every step is dated and any citizen can verify an act online.
+
 <sub>React · FastAPI · Python · PostgreSQL · Vitest · pytest · GitHub Actions</sub>
 
-**[EcoTrack](https://github.com/TSEFACKDEV/ECOTRACK-FRONT)**
+#### [EcoTrack](https://github.com/TSEFACKDEV/ECOTRACK-FRONT)
+
 Waste collection management and route optimisation for Douala — UML analysis first, then a clean MERN implementation, deployed as a live demo.
+
 <sub>React · Node · Express · MongoDB · TypeScript · UML</sub>
 
 Also: [Taskflow](https://github.com/TSEFACKDEV/Taskflow), [Rigo &amp; Enzo](https://github.com/TSEFACKDEV/vehicule), [IDS Sprachschule](https://github.com/TSEFACKDEV/ids-sprachschule), [DATAPIPE](https://github.com/TSEFACKDEV/DATAPIPE) (ETL in Rust), [devops-cli-tool](https://github.com/TSEFACKDEV/devops-cli-tool).
 
 ## Stack
 
-**Frontend** — React, Next.js, TypeScript, Tailwind CSS, Zustand, Redux Toolkit
-**Mobile** — React Native, Expo, .NET MAUI
-**Backend** — Node.js, Express, Prisma, C#/.NET, ASP.NET Core, EF Core, Python, FastAPI
-**Data** — PostgreSQL, MongoDB, MySQL
-**Infrastructure** — Docker, GitHub Actions, Linux, Vercel
-**Real time and devices** — MQTT, Socket.IO, ESP32
+**Frontend** — React, Next.js, TypeScript, Tailwind CSS, Zustand, Redux Toolkit<br />
+**Mobile** — React Native, Expo, .NET MAUI<br />
+**Backend** — Node.js, Express, Prisma, C#/.NET, ASP.NET Core, EF Core, Python, FastAPI<br />
+**Data** — PostgreSQL, MongoDB, MySQL<br />
+**Infrastructure** — Docker, GitHub Actions, Linux, Vercel<br />
+**Real time and devices** — MQTT, Socket.IO, ESP32<br />
 **Testing** — Vitest, pytest, xUnit
 
 ## Availability
