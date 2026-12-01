@@ -45,8 +45,8 @@
 
 <div align="center">
 
-<img height="165" src="https://ghrs-kleindevs-projects.vercel.app/api?username=TSEFACKDEV&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="GitHub stats" />
-<img height="165" src="https://ghrs-kleindevs-projects.vercel.app/api/top-langs/?username=TSEFACKDEV&layout=compact&langs_count=8&hide=html,css,scss,less&theme=transparent&title_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="Top languages" />
+<img height="165" src="https://ghrs-kleindevs-projects.vercel.app/api?username=TSEFACKDEV&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="GitHub stats" />
+<img height="165" src="https://ghrs-kleindevs-projects.vercel.app/api/top-langs/?username=TSEFACKDEV&layout=compact&langs_count=8&hide=html,css,scss,less&theme=transparent&title_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="Top languages" />
 
 <br/>
 
@@ -58,12 +58,12 @@
 
 <div align="center">
 
-<a href="https://github.com/TSEFACKDEV/faucon-client"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=faucon-client&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="Faucon" /></a>
-<a href="https://github.com/TSEFACKDEV/tsefack-portfolio"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=tsefack-portfolio&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="tsefack-portfolio" /></a>
-<a href="https://github.com/TSEFACKDEV/buyandsale-server"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=buyandsale-server&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="BuyAndSale API" /></a>
-<a href="https://github.com/TSEFACKDEV/LocatCam_server"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=LocatCam_server&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="LocatCam API" /></a>
-<a href="https://github.com/TSEFACKDEV/safinum-nkaplingua"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=safinum-nkaplingua&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="NkapLingua" /></a>
-<a href="https://github.com/TSEFACKDEV/gestactes"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=gestactes&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=3600&v=3" alt="GestActes" /></a>
+<a href="https://github.com/TSEFACKDEV/faucon-client"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=faucon-client&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="Faucon" /></a>
+<a href="https://github.com/TSEFACKDEV/tsefack-portfolio"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=tsefack-portfolio&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="tsefack-portfolio" /></a>
+<a href="https://github.com/TSEFACKDEV/buyandsale-server"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=buyandsale-server&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="BuyAndSale API" /></a>
+<a href="https://github.com/TSEFACKDEV/LocatCam_server"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=LocatCam_server&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="LocatCam API" /></a>
+<a href="https://github.com/TSEFACKDEV/safinum-nkaplingua"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=safinum-nkaplingua&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="NkapLingua" /></a>
+<a href="https://github.com/TSEFACKDEV/gestactes"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=gestactes&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B&cache_seconds=7200&v=4" alt="GestActes" /></a>
 
 </div>
 
