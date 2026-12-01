@@ -1,23 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,60:101E38,100:1E3A5F&height=190&section=header&text=Calvin%20Klein%20Tsefack&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%C2%B7%20Web%2C%20Mobile%20%26%20Real-time%20Systems&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Calvin Klein Tsefack" />
+<img src="assets/banner.svg" width="100%" alt="Calvin Klein Tsefack — Fullstack Developer" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Calvin+Klein+Tsefack;Fullstack+Developer+%7C+Douala%2C+Cameroon;TypeScript+%C2%B7+React+%C2%B7+Node+%C2%B7+PostgreSQL;I+build+for+bad+networks+and+old+phones" alt="Typing SVG" /></a>
+<a href="https://tsefack.online"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+for+bad+networks+and+old+phones;TypeScript+%C2%B7+React+%C2%B7+Node+%C2%B7+PostgreSQL;From+ESP32+firmware+to+the+control+tower" alt="Typing SVG" /></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=TSEFACKDEV&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/TSEFACKDEV?tab=followers"><img src="https://img.shields.io/github/followers/TSEFACKDEV?label=Followers&style=for-the-badge&color=2563EB&labelColor=0B1220" alt="Followers" /></a>
-<a href="https://tsefack.online"><img src="https://img.shields.io/badge/Portfolio-tsefack.online-0B1220?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<img src="https://komarev.com/ghpvc/?username=TSEFACKDEV&label=Profile%20views&color=0B1220&style=flat-square" alt="Profile views" />
+<a href="https://tsefack.online"><img src="https://img.shields.io/badge/Portfolio-tsefack.online-0B1220?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/"><img src="https://img.shields.io/badge/LinkedIn-Calvin_Klein_Tsefack-0B1220?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<a href="mailto:tsefackcalvinklein@gmail.com"><img src="https://img.shields.io/badge/Email-tsefackcalvinklein@gmail.com-0B1220?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
 
 </div>
 
 ## 👋 About me
 
-- 🔭 I'm currently building **[Faucon](https://github.com/TSEFACKDEV/faucon-client)** — real-time fleet telemetry, from ESP32 firmware to the control tower.
+- 🔭 Currently building **[Faucon](https://github.com/TSEFACKDEV/faucon-client)** — real-time fleet telemetry, from ESP32 firmware to the control tower.
 - 🎓 Final-year software engineering student at **ENSPD**, Douala (Level 5).
-- 🌱 Currently going deeper into **Django REST Framework** and **Java / Spring Boot**.
+- 🌱 Going deeper into **Django REST Framework** and **Java / Spring Boot**.
 - 💬 Ask me about **TypeScript, React / Next.js, Node, PostgreSQL, Docker and IoT**.
 - 🚀 I ship products that work where the connection drops: marketplaces, fleet tracking, public services.
 - ⚡ I'd rather debug a reconnection than a landing page.
@@ -31,9 +31,9 @@
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,sass&theme=dark&perline=10" alt="Frontend" />
 
-**Mobile & backend**
+**Backend & data**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,prisma,postgres,mongodb,python,fastapi,cs,dotnet&theme=dark&perline=10" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb,python,fastapi,cs,dotnet&theme=dark&perline=10" alt="Backend" />
 
 **Tools & infrastructure**
 
@@ -91,10 +91,6 @@
 </div>
 
 <br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A5F,100:080D18&height=120&section=footer" width="100%" alt="" />
-</div>
 
 <div align="center">
   <sub>Open to a five-month end-of-studies internship · 6 February – 6 June 2027 · and remote fullstack work</sub>

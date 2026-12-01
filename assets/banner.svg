@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" role="img" aria-label="Calvin Klein Tsefack — Fullstack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="55%" stop-color="#101E38"/>
+      <stop offset="100%" stop-color="#1B3557"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0.1" r="0.7">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7DA2CE" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="240" fill="url(#bg)"/>
+  <rect width="1280" height="240" fill="url(#grid)"/>
+  <rect width="1280" height="240" fill="url(#glow)"/>
+
+  <rect x="0" y="234" width="1280" height="6" fill="url(#accent)"/>
+
+  <text x="80" y="104" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4" fill="#38BDF8">FULLSTACK DEVELOPER</text>
+
+  <text x="78" y="158" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#F8FAFC">Calvin Klein Tsefack</text>
+
+  <text x="80" y="196" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#93A4BF">Web · Mobile · Real-time &amp; IoT systems — Douala, Cameroon</text>
+
+  <g opacity="0.75">
+    <circle cx="1130" cy="70" r="5" fill="#38BDF8"/>
+    <circle cx="1190" cy="108" r="4" fill="#38BDF8" opacity="0.6"/>
+    <circle cx="1080" cy="120" r="3" fill="#38BDF8" opacity="0.5"/>
+    <circle cx="1160" cy="170" r="3" fill="#38BDF8" opacity="0.4"/>
+    <path d="M1130 70 L1190 108 L1160 170 L1080 120 Z" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+  </g>
+</svg>
