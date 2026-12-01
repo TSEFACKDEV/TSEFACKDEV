@@ -1,76 +1,101 @@
-# Calvin Klein Tsefack
+<div align="center">
 
-Fullstack developer, Douala — Cameroon
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,60:101E38,100:1E3A5F&height=190&section=header&text=Calvin%20Klein%20Tsefack&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%C2%B7%20Web%2C%20Mobile%20%26%20Real-time%20Systems&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Calvin Klein Tsefack" />
 
-I build web and mobile products end to end: the schema, the API, the interface, the deployment, and the part after launch. Most of my work happens where the connection is bad and the phone is old — marketplaces, fleet tracking, public services.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Calvin+Klein+Tsefack;Fullstack+Developer+%7C+Douala%2C+Cameroon;TypeScript+%C2%B7+React+%C2%B7+Node+%C2%B7+PostgreSQL;I+build+for+bad+networks+and+old+phones" alt="Typing SVG" /></a>
 
-Final-year software engineering student at ENSPD. Currently building **Faucon**, a fleet telemetry platform: ESP32 trackers publish over MQTT, an Express and Prisma API handles geofences and signed commands, and a Next.js control tower and an Expo app follow vehicles live.
+<br/>
 
-[tsefack.online](https://tsefack.online) · [LinkedIn](https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/) · [tsefackcalvinklein@gmail.com](mailto:tsefackcalvinklein@gmail.com) · [CV](https://tsefack.online/cv.pdf)
+<img src="https://komarev.com/ghpvc/?username=TSEFACKDEV&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/TSEFACKDEV?tab=followers"><img src="https://img.shields.io/github/followers/TSEFACKDEV?label=Followers&style=for-the-badge&color=2563EB&labelColor=0B1220" alt="Followers" /></a>
+<a href="https://tsefack.online"><img src="https://img.shields.io/badge/Portfolio-tsefack.online-0B1220?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
 
-<a href="https://tsefack.online/work/faucon"><img src="https://tsefack.online/work/faucon.jpg" alt="Faucon — fleet telemetry control tower" width="100%" /></a>
+</div>
 
-<sub>Faucon — fleet telemetry. Next.js, Express, Prisma, PostgreSQL, MQTT, Socket.IO, React Native, ESP32-C3.</sub>
+## 👋 About me
 
-## Selected work
+- 🔭 I'm currently building **[Faucon](https://github.com/TSEFACKDEV/faucon-client)** — real-time fleet telemetry, from ESP32 firmware to the control tower.
+- 🎓 Final-year software engineering student at **ENSPD**, Douala (Level 5).
+- 🌱 Currently going deeper into **Django REST Framework** and **Java / Spring Boot**.
+- 💬 Ask me about **TypeScript, React / Next.js, Node, PostgreSQL, Docker and IoT**.
+- 🚀 I ship products that work where the connection drops: marketplaces, fleet tracking, public services.
+- ⚡ I'd rather debug a reconnection than a landing page.
+- 📫 Reach me at **tsefackcalvinklein@gmail.com** — or through my [portfolio](https://tsefack.online).
 
-**[BuyAndSale](https://buyandsale.cm)**
+## 🛠️ Tech stack
 
-A marketplace for buying and selling across Cameroon, live with a web client and an Android app. I built the API, the data model, the media pipeline and the mobile experience.
+<div align="center">
 
-<sub>2025 · React · React Native · TypeScript · Node · Express · Prisma · PostgreSQL · [buyandsale.cm](https://buyandsale.cm) · [case study](https://tsefack.online/work/buyandsale)</sub>
+**Frontend**
 
-**[Faucon](https://github.com/TSEFACKDEV/faucon-client)**
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,sass&theme=dark&perline=10" alt="Frontend" />
 
-Fleet telemetry from tracker to control tower. Firmware, MQTT ingestion, a typed API, live position, trip replay, geofences and alerts.
+**Mobile & backend**
 
-<sub>2026 · Next.js · React Native · Express · Prisma · PostgreSQL · MQTT · Socket.IO · ESP32-C3 · [web](https://github.com/TSEFACKDEV/faucon-client) · [mobile](https://github.com/TSEFACKDEV/faucon-mobile) · [API](https://github.com/TSEFACKDEV/faucon-api)</sub>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,prisma,postgres,mongodb,python,fastapi,cs,dotnet&theme=dark&perline=10" alt="Backend" />
 
-**[LocatCam](https://github.com/TSEFACKDEV/LocatCam_server)**
+**Tools & infrastructure**
 
-Student housing, end to end. A .NET 10 API with JWT refresh tokens, geospatial search, messaging and moderation, and a .NET MAUI app that keeps working offline.
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel,postman,figma&theme=dark&perline=10" alt="Tools" />
 
-<sub>2026 · C# · ASP.NET Core · EF Core · PostgreSQL · Docker · .NET MAUI · [API](https://github.com/TSEFACKDEV/LocatCam_server) · [mobile](https://github.com/TSEFACKDEV/LocatCam_mobile)</sub>
+</div>
 
-**[NkapLingua](https://github.com/TSEFACKDEV/safinum-nkaplingua)**
+## 📊 GitHub stats
 
-A browser extension that translates financial interfaces into Fulfulde, Ewondo and Duala without modifying the host site and without reading sensitive fields.
+<div align="center">
 
-<sub>JavaScript · Chrome MV3 · Python · FastAPI · NLLB · GitHub Actions</sub>
+<img height="165" src="https://ghrs-kleindevs-projects.vercel.app/api?username=TSEFACKDEV&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="GitHub stats" />
+<img height="165" src="https://ghrs-kleindevs-projects.vercel.app/api/top-langs/?username=TSEFACKDEV&layout=compact&langs_count=8&hide=html,css,scss,less&theme=transparent&title_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="Top languages" />
 
-**[GestActes](https://github.com/TSEFACKDEV/gestactes)**
+<br/>
 
-Requests, instructions, signature, archive. A civic workflow where every step is dated and any citizen can verify an act online.
+<img src="https://streak-stats.demolab.com?user=TSEFACKDEV&theme=transparent&hide_border=true&background=00000000&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=93A4BF&dates=64748B&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
 
-<sub>React · FastAPI · Python · PostgreSQL · Vitest · pytest · GitHub Actions</sub>
+</div>
 
-**[EcoTrack](https://github.com/TSEFACKDEV/ECOTRACK-FRONT)**
+## 🚀 Featured projects
 
-Waste collection management and route optimisation for Douala — UML analysis first, then a clean MERN implementation, deployed as a live demo.
+<div align="center">
 
-<sub>React · Node · Express · MongoDB · TypeScript · UML</sub>
+<a href="https://github.com/TSEFACKDEV/faucon-client"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=faucon-client&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="Faucon" /></a>
+<a href="https://github.com/TSEFACKDEV/tsefack-portfolio"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=tsefack-portfolio&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="tsefack-portfolio" /></a>
+<a href="https://github.com/TSEFACKDEV/buyandsale-server"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=buyandsale-server&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="BuyAndSale API" /></a>
+<a href="https://github.com/TSEFACKDEV/LocatCam_server"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=LocatCam_server&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="LocatCam API" /></a>
+<a href="https://github.com/TSEFACKDEV/safinum-nkaplingua"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=safinum-nkaplingua&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="NkapLingua" /></a>
+<a href="https://github.com/TSEFACKDEV/gestactes"><img width="48%" src="https://ghrs-kleindevs-projects.vercel.app/api/pin/?username=TSEFACKDEV&repo=gestactes&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=93A4BF&border_color=1E293B" alt="GestActes" /></a>
 
-**Other work** — [Taskflow](https://github.com/TSEFACKDEV/Taskflow), [Rigo &amp; Enzo](https://github.com/TSEFACKDEV/vehicule), [IDS Sprachschule](https://github.com/TSEFACKDEV/ids-sprachschule), [DATAPIPE](https://github.com/TSEFACKDEV/DATAPIPE) (ETL in Rust), [devops-cli-tool](https://github.com/TSEFACKDEV/devops-cli-tool).
+</div>
 
-<p align="center">
-  <a href="https://github.com/TSEFACKDEV/safinum-nkaplingua"><img src="https://tsefack.online/work/nkaplingua.jpg" alt="NkapLingua — financial interfaces translated into Fulfulde, Ewondo and Duala" height="250" /></a>
-  <a href="https://github.com/TSEFACKDEV/gestactes"><img src="https://tsefack.online/work/gestactes.jpg" alt="GestActes — administrative acts, traceable from request to signature" height="250" /></a>
-</p>
+## 🐍 Contribution snake
 
-<sub>NkapLingua, left — a translation layer that never touches the host page. GestActes, right — administrative acts, traceable from request to signature.</sub>
+<div align="center">
 
-## Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TSEFACKDEV/TSEFACKDEV/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TSEFACKDEV/TSEFACKDEV/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/TSEFACKDEV/TSEFACKDEV/output/github-snake.svg" width="100%" />
+</picture>
 
-**Frontend** — React, Next.js, TypeScript, Tailwind CSS, Zustand, Redux Toolkit<br />
-**Mobile** — React Native, Expo, .NET MAUI<br />
-**Backend** — Node.js, Express, Prisma, C#/.NET, ASP.NET Core, EF Core, Python, FastAPI<br />
-**Data** — PostgreSQL, MongoDB, MySQL<br />
-**Infrastructure** — Docker, GitHub Actions, Linux, Vercel<br />
-**Real time and devices** — MQTT, Socket.IO, ESP32<br />
-**Testing** — Vitest, pytest, xUnit
+</div>
 
-## Availability
+## 📫 Connect
 
-Looking for a five-month end-of-studies internship, 6 February to 6 June 2027 — a real problem set by the company, not a toy project. Also open to remote fullstack work.
+<div align="center">
 
-<sub>Portfolio in French — [tsefack.online/fr](https://tsefack.online/fr)</sub>
+<a href="mailto:tsefackcalvinklein@gmail.com"><img src="https://img.shields.io/badge/Gmail-tsefackcalvinklein@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/"><img src="https://img.shields.io/badge/LinkedIn-Calvin_Klein_Tsefack-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://tsefack.online"><img src="https://img.shields.io/badge/Website-tsefack.online-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://tsefack.online/cv.pdf"><img src="https://img.shields.io/badge/CV-Download-1F2937?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A5F,100:080D18&height=120&section=footer" width="100%" alt="" />
+</div>
+
+<div align="center">
+  <sub>Open to a five-month end-of-studies internship · 6 February – 6 June 2027 · and remote fullstack work</sub>
+</div>
