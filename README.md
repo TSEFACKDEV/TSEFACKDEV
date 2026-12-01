@@ -1,145 +1,57 @@
-<div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Calvin Klein Tsefack — Fullstack developer, web, mobile and real-time systems" />
-</div>
+# Calvin Klein Tsefack
 
-<p align="center">
-  <a href="https://tsefack.online"><img src="https://img.shields.io/badge/Portfolio-tsefack.online-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/"><img src="https://img.shields.io/badge/LinkedIn-Calvin_Klein_Tsefack-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tsefackcalvinklein@gmail.com"><img src="https://img.shields.io/badge/Email-tsefackcalvinklein@gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+Fullstack developer, Douala — Cameroon
 
-<p align="center">
-  <strong>I build software end to end — interface, API, database, deployment — and ship it to production.</strong><br />
-  Final-year software engineering student at ENSPD (Douala, Cameroon), focused on web, mobile and real-time systems.
-</p>
+I build web and mobile products end to end: the schema, the API, the interface, the deployment, and the part after launch. Most of my work happens where the connection is bad and the phone is old — marketplaces, fleet tracking, public services.
 
----
+Final-year software engineering student at ENSPD. Currently building **Faucon**, a fleet telemetry platform: ESP32 trackers publish over MQTT, an Express and Prisma API handles geofences and signed commands, and a Next.js control tower and an Expo app follow vehicles live.
 
-## What I do
+[tsefack.online](https://tsefack.online) · [LinkedIn](https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/) · [tsefackcalvinklein@gmail.com](mailto:tsefackcalvinklein@gmail.com)
 
-I take a product from an idea to something people actually use: data modelling, typed APIs, interfaces that stay fast on a weak connection, and a deployment that does not fall over. My work sits where the web, mobile and connected devices meet — marketplaces, fleet telemetry, logistics and public services.
+<a href="https://tsefack.online/work/faucon"><img src="https://tsefack.online/work/faucon.jpg" alt="Faucon — fleet telemetry control tower" width="100%" /></a>
 
-- **End-to-end delivery** — from PostgreSQL schema to the screen, including authentication, media pipeline and deployment.
-- **Real-time systems** — MQTT ingestion, Socket.IO streaming, state consistency under reconnection and latency.
-- **Mobile with the same standard** — Expo/React Native and .NET MAUI apps designed for unstable networks, not for demos.
-- **Backend rigour** — typed contracts, migrations, tests, pull requests and documented decisions.
-
----
+<sub>Faucon — fleet telemetry. Next.js, Express, Prisma, PostgreSQL, MQTT, Socket.IO, React Native, ESP32-C3.</sub>
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://buyandsale.cm"><img src="https://tsefack.online/work/buyandsale.jpg" width="100%" alt="BuyAndSale marketplace" /></a>
-      <h3><a href="https://buyandsale.cm">BuyAndSale</a> — marketplace</h3>
-      <p>A Cameroonian marketplace to buy and sell online, in production with web and mobile clients. Typed REST API, Prisma schema and migrations, secure Cloudinary media pipeline, JWT authentication.</p>
-      <p><code>React</code> <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Cloudinary</code></p>
-      <p>
-        <a href="https://buyandsale.cm">Live site</a> ·
-        <a href="https://github.com/TSEFACKDEV/mobile-BuyandSale">Mobile app</a> ·
-        <a href="https://tsefack.online/work/buyandsale">Case study</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/TSEFACKDEV/faucon-client"><img src="https://tsefack.online/work/faucon.jpg" width="100%" alt="Faucon fleet telemetry" /></a>
-      <h3><a href="https://github.com/TSEFACKDEV/faucon-client">Faucon</a> — fleet telemetry</h3>
-      <p>An ESP32-C3 tracker publishes over MQTT; an Express/Prisma API handles geofences, alerts and HMAC-signed commands; a Next.js control tower and an Expo app follow vehicles live.</p>
-      <p><code>Next.js</code> <code>React Native</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>MQTT</code> <code>Socket.IO</code> <code>ESP32-C3</code></p>
-      <p>
-        <a href="https://github.com/TSEFACKDEV/faucon-client">Web</a> ·
-        <a href="https://github.com/TSEFACKDEV/faucon-mobile">Mobile</a> ·
-        <a href="https://github.com/TSEFACKDEV/faucon-api">API</a> ·
-        <a href="https://tsefack.online/work/faucon">Case study</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/TSEFACKDEV/LocatCam_server"><img src="https://tsefack.online/work/locatcam/home.jpg" width="100%" alt="LocatCam student housing" /></a>
-      <h3><a href="https://github.com/TSEFACKDEV/LocatCam_server">LocatCam</a> — student housing</h3>
-      <p>Housing platform for Cameroonian students: .NET 10 API with JWT refresh tokens, geospatial listing search, messaging and moderation, plus a .NET MAUI Android app with offline favourites.</p>
-      <p><code>C#</code> <code>.NET 10</code> <code>ASP.NET Core</code> <code>EF Core</code> <code>PostgreSQL</code> <code>Docker</code> <code>.NET MAUI</code></p>
-      <p>
-        <a href="https://github.com/TSEFACKDEV/LocatCam_server">API</a> ·
-        <a href="https://github.com/TSEFACKDEV/LocatCam_mobile">Mobile app</a> ·
-        <a href="https://tsefack.online/work/locatcam">Case study</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/TSEFACKDEV/safinum-nkaplingua"><img src="https://tsefack.online/work/nkaplingua.jpg" width="100%" alt="NkapLingua browser extension" /></a>
-      <h3><a href="https://github.com/TSEFACKDEV/safinum-nkaplingua">NkapLingua</a> — financial accessibility</h3>
-      <p>A browser extension that translates financial interfaces into Fulfulde, Ewondo and Duala without touching the host site and without reading sensitive fields. CI pipeline and automated checks.</p>
-      <p><code>JavaScript</code> <code>Chrome MV3</code> <code>Python</code> <code>FastAPI</code> <code>NLLB</code> <code>GitHub Actions</code></p>
-      <p><a href="https://github.com/TSEFACKDEV/safinum-nkaplingua">Repository</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/TSEFACKDEV/gestactes"><img src="https://tsefack.online/work/gestactes.jpg" width="100%" alt="GestActes administrative workflow" /></a>
-      <h3><a href="https://github.com/TSEFACKDEV/gestactes">GestActes</a> — administrative workflow</h3>
-      <p>A civic workflow where a citizen requests an act, an agent instructs it, a validator signs it, and the system archives it with public verification. Tested with Vitest and pytest in CI.</p>
-      <p><code>React</code> <code>FastAPI</code> <code>Python</code> <code>PostgreSQL</code> <code>GitHub API</code> <code>Vitest</code> <code>pytest</code></p>
-      <p><a href="https://github.com/TSEFACKDEV/gestactes">Repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/TSEFACKDEV/ECOTRACK-FRONT"><img src="https://tsefack.online/work/ecotrack.jpg" width="100%" alt="EcoTrack waste collection routing" /></a>
-      <h3><a href="https://github.com/TSEFACKDEV/ECOTRACK-FRONT">EcoTrack</a> — waste collection routing</h3>
-      <p>Waste collection management and route optimisation for Douala. Full UML analysis, then a clean MVC implementation on the MERN stack, deployed as a live demo.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>TypeScript</code> <code>UML</code></p>
-      <p>
-        <a href="https://github.com/TSEFACKDEV/ECOTRACK-FRONT">Front</a> ·
-        <a href="https://github.com/TSEFACKDEV/ECOTRACK-BACK">API</a>
-      </p>
-    </td>
-  </tr>
-</table>
+**[BuyAndSale](https://buyandsale.cm)**
+A marketplace for buying and selling across Cameroon, live with a web client and an Android app. I built the API, the data model, the media pipeline and the mobile experience.
+<sub>2025 · React · React Native · TypeScript · Node · Express · Prisma · PostgreSQL · [buyandsale.cm](https://buyandsale.cm) · [case study](https://tsefack.online/work/buyandsale)</sub>
 
-**More projects:** [Taskflow](https://github.com/TSEFACKDEV/Taskflow) (project management, Next.js + Prisma) · [Rigo &amp; Enzo](https://github.com/TSEFACKDEV/vehicule) (dealership catalogue) · [IDS Sprachschule](https://github.com/TSEFACKDEV/ids-sprachschule) (bilingual institutional site) · [DATAPIPE](https://github.com/TSEFACKDEV/DATAPIPE) (lightweight ETL in Rust) · [devops-cli-tool](https://github.com/TSEFACKDEV/devops-cli-tool) (Python CLI)
+**[Faucon](https://github.com/TSEFACKDEV/faucon-client)**
+Fleet telemetry from tracker to control tower. Firmware, MQTT ingestion, a typed API, live position, trip replay, geofences and alerts.
+<sub>2026 · Next.js · React Native · Express · Prisma · PostgreSQL · MQTT · Socket.IO · ESP32-C3 · [web](https://github.com/TSEFACKDEV/faucon-client) · [mobile](https://github.com/TSEFACKDEV/faucon-mobile) · [API](https://github.com/TSEFACKDEV/faucon-api)</sub>
 
----
+**[LocatCam](https://github.com/TSEFACKDEV/LocatCam_server)**
+Student housing, end to end. A .NET 10 API with JWT refresh tokens, geospatial search, messaging and moderation, and a .NET MAUI app that keeps working offline.
+<sub>2026 · C# · ASP.NET Core · EF Core · PostgreSQL · Docker · .NET MAUI · [API](https://github.com/TSEFACKDEV/LocatCam_server) · [mobile](https://github.com/TSEFACKDEV/LocatCam_mobile)</sub>
 
-## Tech stack
+**[NkapLingua](https://github.com/TSEFACKDEV/safinum-nkaplingua)**
+A browser extension that translates financial interfaces into Fulfulde, Ewondo and Duala without modifying the host site and without reading sensitive fields.
+<sub>JavaScript · Chrome MV3 · Python · FastAPI · NLLB · GitHub Actions</sub>
 
-| | |
-|---|---|
-| **Frontend** | <img src="https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Next.js-0B1220?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" /> <img src="https://img.shields.io/badge/Tailwind_CSS-0B1220?style=flat-square&logo=tailwindcss&logoColor=38BDF8" /> <img src="https://img.shields.io/badge/Zustand-0B1220?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Redux_Toolkit-0B1220?style=flat-square&logo=redux&logoColor=764ABC" /> |
-| **Mobile** | <img src="https://img.shields.io/badge/React_Native-0B1220?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Expo-0B1220?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/.NET_MAUI-0B1220?style=flat-square&logo=dotnet&logoColor=512BD4" /> <img src="https://img.shields.io/badge/React_Navigation-0B1220?style=flat-square&logo=react&logoColor=61DAFB" /> |
-| **Backend** | <img src="https://img.shields.io/badge/Node.js-0B1220?style=flat-square&logo=nodedotjs&logoColor=5FA04E" /> <img src="https://img.shields.io/badge/Express-0B1220?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/C%23-0B1220?style=flat-square&logo=dotnet&logoColor=512BD4" /> <img src="https://img.shields.io/badge/ASP.NET_Core-0B1220?style=flat-square&logo=dotnet&logoColor=512BD4" /> <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=FFD43B" /> <img src="https://img.shields.io/badge/FastAPI-0B1220?style=flat-square&logo=fastapi&logoColor=009688" /> |
-| **Data** | <img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=4169E1" /> <img src="https://img.shields.io/badge/Prisma-0B1220?style=flat-square&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-0B1220?style=flat-square&logo=mongodb&logoColor=47A248" /> <img src="https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=4479A1" /> |
-| **DevOps** | <img src="https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=2496ED" /> <img src="https://img.shields.io/badge/GitHub_Actions-0B1220?style=flat-square&logo=githubactions&logoColor=2088FF" /> <img src="https://img.shields.io/badge/Linux-0B1220?style=flat-square&logo=linux&logoColor=FCC624" /> <img src="https://img.shields.io/badge/Vercel-0B1220?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=F05032" /> |
-| **IoT & real time** | <img src="https://img.shields.io/badge/MQTT-0B1220?style=flat-square&logo=eclipsemosquitto&logoColor=660066" /> <img src="https://img.shields.io/badge/Socket.IO-0B1220?style=flat-square&logo=socketdotio&logoColor=white" /> <img src="https://img.shields.io/badge/ESP32--C3-0B1220?style=flat-square&logo=espressif&logoColor=E7352C" /> |
-| **Testing** | <img src="https://img.shields.io/badge/Vitest-0B1220?style=flat-square&logo=vitest&logoColor=6E9F18" /> <img src="https://img.shields.io/badge/pytest-0B1220?style=flat-square&logo=pytest&logoColor=0A9EDC" /> <img src="https://img.shields.io/badge/xUnit-0B1220?style=flat-square&logo=dotnet&logoColor=512BD4" /> |
+**[GestActes](https://github.com/TSEFACKDEV/gestactes)**
+Requests, instructions, signature, archive. A civic workflow where every step is dated and any citizen can verify an act online.
+<sub>React · FastAPI · Python · PostgreSQL · Vitest · pytest · GitHub Actions</sub>
 
----
+**[EcoTrack](https://github.com/TSEFACKDEV/ECOTRACK-FRONT)**
+Waste collection management and route optimisation for Douala — UML analysis first, then a clean MERN implementation, deployed as a live demo.
+<sub>React · Node · Express · MongoDB · TypeScript · UML</sub>
 
-## How I work
+Also: [Taskflow](https://github.com/TSEFACKDEV/Taskflow), [Rigo &amp; Enzo](https://github.com/TSEFACKDEV/vehicule), [IDS Sprachschule](https://github.com/TSEFACKDEV/ids-sprachschule), [DATAPIPE](https://github.com/TSEFACKDEV/DATAPIPE) (ETL in Rust), [devops-cli-tool](https://github.com/TSEFACKDEV/devops-cli-tool).
 
-```
-Model the data first  →  typed contracts  →  small increments  →  tests and review  →  ship  →  measure  →  document
-```
+## Stack
 
-- **Clarity over cleverness.** A schema and an API contract that a teammate can read are worth more than a dense abstraction.
-- **Production is the standard.** Reconnections, latency, offline states and observability are part of the design, not the polish.
-- **Documentation is part of the deliverable.** Every project above ships with a README, architecture notes and setup steps.
-- **Feedback is a feature.** User returns and code review change what gets built next.
+**Frontend** — React, Next.js, TypeScript, Tailwind CSS, Zustand, Redux Toolkit
+**Mobile** — React Native, Expo, .NET MAUI
+**Backend** — Node.js, Express, Prisma, C#/.NET, ASP.NET Core, EF Core, Python, FastAPI
+**Data** — PostgreSQL, MongoDB, MySQL
+**Infrastructure** — Docker, GitHub Actions, Linux, Vercel
+**Real time and devices** — MQTT, Socket.IO, ESP32
+**Testing** — Vitest, pytest, xUnit
 
----
+## Availability
 
-## Currently
+Looking for a five-month end-of-studies internship, 6 February to 6 June 2027 — a real problem set by the company, not a toy project. Also open to remote fullstack work.
 
-- Final-year software engineering student at **ENSPD, Douala** (Level 5).
-- Building **Faucon** — real-time fleet telemetry, from ESP32 firmware to the control tower.
-- Looking for a **5-month end-of-studies internship** (6 February – 6 June 2027) on a real company problem, in Cameroon or abroad — and open to **remote fullstack work**.
-
----
-
-## Contact
-
-<p>
-  <a href="https://tsefack.online"><img src="https://img.shields.io/badge/Website-tsefack.online-2563EB?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/calvin-klein-tsefack-a30a5632b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:tsefackcalvinklein@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-1F2937?style=flat-square&logo=gmail&logoColor=white" /></a>
-</p>
-
-<sub>Version française du portfolio : [tsefack.online/fr](https://tsefack.online/fr) · Douala, Cameroun</sub>
+<sub>Portfolio in French — [tsefack.online/fr](https://tsefack.online/fr)</sub>
